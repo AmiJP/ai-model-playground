@@ -1,0 +1,44 @@
+Deadline: Wed, Oct 1 - 11:59 PM EST (midnight).
+Project Overview
+Create an AI Model Playground, a web app where users enter a single prompt and instantly
+see responses from two or more AI models side-by-side. The platform should act as a
+comparison tool, streaming outputs in real time while also displaying performance metrics and
+cost details in one place.
+What You Need to Build
+Backend Requirements (NestJS)
+● Session Management: Create endpoints to start and manage comparison sessions.
+● AI Provider Integration: Integrate with at least 2 AI models (can be of the same or
+different provider).
+● Real-time Streaming: Realtime chunk by chunk streaming of LLM output
+● Error Handling: Handle API failures and rate limits gracefully.
+● Data Storage: Store prompts, responses, and basic metrics for each comparison.
+Frontend Requirements (Next.js)
+● Single-Page Interface: Clean UI with a prompt input area.
+● Three-Column Layout: Show responses from all models side-by-side with live
+streaming text.
+● Real-time Updates: Indicate model status (typing → streaming → complete → error).
+● Results Display: Render responses as readable Markdown with clear formatting.
+Core Functionality
+When a user submits a prompt:
+1. The system sends the same prompt to all selected AI models simultaneously.
+2. Each model responds and streams text back in real time.
+3. The frontend displays 2-3 columns showing live responses as they generate.
+4. Users can compare response speed, quality, and cost.
+5. All responses are saved for future reference.
+You may add any other features i.e. Login/Signup (passport js, clerk, auth0 etc) or details
+that you think would improve the user experience.
+Success Criteria
+● One prompt → two models responding simultaneously in real time.
+● Each model column shows clear status updates during the response process.
+● Responses stream smoothly without blocking the UI.
+● Application handles connection issues gracefully.
+● Clean, professional interface that’s easy to use.
+● The project runs locally with clear setup instructions.
+Submission Requirements
+1. Live Demo: Deployed application with working URL.
+2. Source Code: Public GitHub repository with clean, documented code.
+3. Documentation: README with setup instructions, environment variables
+(.env.example), and project explanation.
+Deployment
+● Frontend: Vercel, Netlify, or similar
+● Backend: Railway, Render, or similar
